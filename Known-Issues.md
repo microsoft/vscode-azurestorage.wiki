@@ -9,3 +9,13 @@ This extension focuses on developer scenarios that are convenient from within VS
 For these scenarios and other advanced features, please use [Microsoft Azure Storage Explorer](https://storageexplorer.com), which is free and available cross-platform for Linux, MacOS and Windows.
 
 Feedback on unsupported or desired features, as well as issues that you find, is always encouraged. Open an [issue](https://github.com/Microsoft/vscode-azurestorage/issues).
+
+### AzCopy on Linux
+
+`libsecret-1-dev` is required for AzCopy transfers on Linux and is not installed by default in many distros running in WSL.
+To install it on Debian based distros, run
+
+```
+sudo apt update
+sudo apt install libsecret-1-dev
+```
