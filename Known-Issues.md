@@ -12,10 +12,10 @@ Feedback on unsupported or desired features, as well as issues that you find, is
 
 ### AzCopy on Linux
 
-`libsecret-1-dev` is required for AzCopy transfers on Linux and is not installed by default in many distros running in WSL.
+`libsecret-1-0` is required for AzCopy transfers on Linux and is not installed by default in many distros running in WSL.
 To install it on Debian based distros, run
 
 ```
 sudo apt update
-sudo apt install libsecret-1-dev
+sudo apt install libsecret-1-0
 ```
